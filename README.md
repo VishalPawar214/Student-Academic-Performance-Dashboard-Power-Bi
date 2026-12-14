@@ -88,7 +88,7 @@ These filters allow users to explore student performance from different perspect
 
 ## 📷 Dashboard Preview
 
-![Student Academic Performance Dashboard](screenshots/dashboard.png)
+![Student Academic Performance Dashboard](C:\Users\Vishal\OneDrive\Pictures\Screenshots)
 
 ---
 
